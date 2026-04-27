@@ -1,0 +1,24 @@
+{
+    "name": "mswoft/stdlib",
+    "type": "library",
+    "version": "v2.0.41",
+    "keywords": [
+        "php",
+        "swoole",
+        "helper",
+        "swoft"
+    ],
+    "description": "swoft stclib component",
+    "license": "Apache-2.0",
+    "require": {
+        "php": ">7.1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MSwoft\\Stdlib\\": "src/"
+        },
+        "files": [
+            "src/Helper/Functions.php"
+        ]
+    }
+}
